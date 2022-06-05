@@ -1,4 +1,4 @@
-가장 처음으로 안다르 사이트의 trace 앱을 제공합니다. 
+가장 처음으로 [안다르](https://andar.co.kr/product/detail.html?product_no=7295&cate_no=2030&display_group=1#none) 사이트의 trace 앱을 제공합니다. 
 
 1. 유저가 위시리스트 앱에 아이템을 추가하는 방법
    1. 브라우저 주소창의 아이템을 복사한다 -> 앱에 접속시 클립보드의 내용을 확인시켜주고 자동 등록할 지 묻는다
