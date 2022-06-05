@@ -18,10 +18,17 @@
         1. 대표 이미지 선정 
         1. 원본 사이트로 이동
         1. 현재 가능한 옵션 조회 
-        1. 가격 조회 (원본 가격, 할인 가격, 과거 가격 변동, 최저가알림 )을 제공한다. 
+        1. 가격 조회 (원본 가격, 할인 가격, 과거 가격 변동, 최저가알림, 할인기간  )을 제공한다. 
     
 
 
    
   db 설계
 - https://gitmind.com/app/flowchart/45e11320732
+
+api 리스트
+- 제품 https://andar.co.kr/api/v2/productsdetail/7207
+- 카테고리 https://andarcate.co.kr/api/list
+- https://fit7.cre.ma/andar.co.kr/fit/products/7266/similar_products?id=7266&nonmember_token=&widget_id=35
+- 요청 URL: https://andargift.co.kr/gift/api/get_config
+
