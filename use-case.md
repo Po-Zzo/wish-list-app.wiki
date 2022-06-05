@@ -23,4 +23,5 @@
 
 
    
-   
+  db 설계
+- https://gitmind.com/app/flowchart/45e11320732
